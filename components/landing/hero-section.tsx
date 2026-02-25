@@ -24,13 +24,7 @@ export function HeroSection() {
             >
               Get Started
             </a>
-            <a
-              href="#"
-              className="flex items-center gap-2 rounded-lg border border-border px-6 py-3 text-base font-medium text-foreground transition-all hover:bg-secondary"
-            >
-              <Play className="h-4 w-4" />
-              Watch Demo
-            </a>
+
           </div>
         </div>
 
